@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { extensionExample, sdkDocs, walletRepo } from "../../lib/wallet-links";
 
-export const metadata: Metadata = { title: "Developers" };
+export const metadata: Metadata = { title: "Falcon-512 wallet SDK" };
 
 export default function DevelopersPage() {
   return (
     <section className="review-page">
       <div className="intro">
-        <h1>Build with SolQKit</h1>
-        <p>Use the TypeScript SDK to create passkey wallets and request on-chain approvals.</p>
+        <h1>Build with Falcon-512 approvals</h1>
+        <p>Use the TypeScript SDK to create passkey wallets and offer opt-in post-quantum signing. Hybrid withdrawals require both signatures.</p>
       </div>
       <section className="surface">
         <h2>TypeScript SDK</h2>

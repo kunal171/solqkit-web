@@ -1,8 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import { tagline } from "../lib/site-copy";
 
 const tools = [
-  { href: "/wallet", title: "Wallet demo", description: "Create a passkey wallet and approve a test withdrawal with Falcon-512." },
+  { href: "/wallet#hybrid-demo", title: "Hybrid wallet demo", description: "Try a test withdrawal with a passkey and a Falcon-512 signature." },
   { href: "/review", title: "Token Review", description: "Look up the exact Solana mint and see its price and liquidity." },
   { href: "/hot", title: "Hot Tokens", description: "Explore trending Solana tokens with CoinGecko prices and charts." },
 ];
@@ -12,11 +13,11 @@ export default function Home() {
     <>
       <section className="wallet-hero" aria-labelledby="hero-title">
         <div className="hero-copy">
-          <h1 id="hero-title">A Solana wallet built around your passkey.</h1>
-          <p>Review what you send and add Falcon-512 as a second approval for sensitive actions.</p>
+          <h1 id="hero-title">{tagline}</h1>
+          <p>Enable Falcon-512 alongside your passkey. In hybrid mode, SolQKit verifies both signatures on-chain for withdrawals.</p>
           <div className="hero-actions">
-            <Link href="/wallet" className="primary">Try the wallet demo</Link>
-            <Link href="/review" className="secondary">Review a token</Link>
+            <Link href="/wallet#hybrid-demo" className="primary">Try hybrid signing</Link>
+            <Link href="/developers" className="secondary">Build with the SDK</Link>
           </div>
         </div>
         <div className="hero-media">
@@ -29,10 +30,10 @@ export default function Home() {
             className="hero-image"
           />
           <div className="hero-preview">
-            <p>Wallet approvals</p>
+            <p>Hybrid withdrawal</p>
             <dl>
-              <div><dt>Passkey</dt><dd>Required</dd></div>
-              <div><dt>Falcon-512</dt><dd>Optional</dd></div>
+              <div><dt>Passkey</dt><dd>P-256</dd></div>
+              <div><dt>Post-quantum</dt><dd>Falcon-512</dd></div>
             </dl>
           </div>
         </div>
