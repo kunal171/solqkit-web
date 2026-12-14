@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { extensionDownload, extensionRelease, walletRepo } from "../../lib/wallet-links";
 
 export const metadata: Metadata = { title: "Wallet demo" };
 
@@ -9,18 +11,27 @@ export default function WalletPage() {
         <h1>Try the SolQKit wallet</h1>
         <p>Use the LocalNet demo to try passkey enrollment, Falcon-512 and an SPL token withdrawal with test assets.</p>
       </div>
+      <section id="chrome-extension" className="surface result">
+        <h2>Chrome extension demo</h2>
+        <p className="status">Connect a fixture wallet to the local example app and try site permissions.</p>
+        <div className="launch-actions">
+          <a className="primary" href={extensionDownload}>Download Chrome demo ZIP</a>
+          <a className="secondary" href={extensionRelease}>Release notes</a>
+        </div>
+        <ol className="install-steps">
+          <li>Extract the ZIP and open <code>chrome://extensions</code> in Chrome.</li>
+          <li>Enable <strong>Developer mode</strong> and choose <strong>Load unpacked</strong>.</li>
+          <li>Select the <code>solqkit-chrome-demo</code> folder containing <code>manifest.json</code>.</li>
+        </ol>
+        <p className="status">Follow the <Link href="/developers#chrome-demo">local demo setup</Link> to test the connection.</p>
+      </section>
       <section className="surface result">
         <h2>LocalNet wallet</h2>
         <p className="status">Start the wallet and validator using the setup guide. The demo runs on your own machine.</p>
         <div className="launch-actions">
-          <a className="primary" href="https://github.com/kunal171/solqkit#test-the-passkey-withdrawal">Wallet setup guide</a>
+          <a className="primary" href={walletRepo + "#test-the-passkey-withdrawal"}>Wallet setup guide</a>
           <a className="secondary" href="http://localhost:4173">Open running demo</a>
         </div>
-      </section>
-      <section className="surface result">
-        <h2>Chrome extension</h2>
-        <p className="status">Try site permissions and wallet discovery with the SolQKit reference extension.</p>
-        <a className="secondary launch-actions" href="https://github.com/kunal171/solqkit#browser-extension">Extension setup guide</a>
       </section>
     </section>
   );
