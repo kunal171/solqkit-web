@@ -89,8 +89,8 @@ input { flex: 1 1 14rem; min-width: 0; padding: .59rem .7rem; border: 1px solid 
   color: #f7fffa;
 }
 .hero-copy { align-self: center; padding: clamp(1.25rem, 5vw, 3.6rem); }
-.hero-copy h1 { max-width: 10ch; margin: 0; font-size: clamp(2.75rem, 6vw, 4.95rem); font-weight: 760; letter-spacing: -.065em; line-height: 1.02; }
-.hero-copy p { max-width: 31ch; margin: 1.1rem 0 1.5rem; font-size: 1.06rem; color: #cbe5d9; }
+.hero-copy h1 { max-width: 12ch; margin: 0; font-size: clamp(2.2rem, 5.55vw, 4.55rem); font-weight: 760; letter-spacing: -.065em; line-height: 1.02; text-wrap: balance; }
+.hero-copy p { max-width: 37ch; margin: 1.1rem 0 1.5rem; font-size: 1.06rem; color: #cbe5d9; }
 .hero-actions, .launch-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
 .hero-actions .primary { background: #b6edce; color: #12342a; }
 .hero-actions .primary:hover { background: #dcf8e7; }

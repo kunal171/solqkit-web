@@ -1,8 +1,9 @@
 # SolQKit Web
 
-The SolQKit product site and market tools. Review a Solana mint, see trending
-tokens and pool charts, or open the LocalNet wallet setup guide. The wallet
-program, SDK, and Chrome extension live in the
+Post-quantum signatures for Solana wallets. Try the LocalNet demo to approve
+a test withdrawal with both a passkey and a Falcon-512 signature. The site
+also includes token review and trending Solana pools. The wallet program,
+SDK, and Chrome extension live in the
 [SolQKit wallet repository](https://github.com/kunal171/solqkit).
 
 ## Run locally
