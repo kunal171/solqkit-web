@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { Navigation } from "./navigation";
 import "./globals.css";
@@ -18,7 +19,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <span>SolQKit</span>
           <div>
             <a href="https://github.com/kunal171/solqkit-web">Web source</a>
-            <a href="https://github.com/kunal171/solqkit">Wallet SDK</a>
+            <Link href="/developers">Wallet SDK</Link>
           </div>
         </footer>
       </body>
