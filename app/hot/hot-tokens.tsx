@@ -5,7 +5,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { ChartRange, PoolHistory, TrendingMarket, TrendingToken } from "../../lib/market-api.mjs";
 import { formatUsd } from "../../lib/market-format.mjs";
 import { drawPriceChart } from "../../lib/price-chart.mjs";
-import { MarketCredit, Metrics, readMarket } from "../market-ui";
+import { CoinGeckoCredit, MarketCredit, Metrics, readMarket } from "../market-ui";
 
 const ranges: ChartRange[] = ["24h", "7d", "30d"];
 const percentage = new Intl.NumberFormat("en-US", { signDisplay: "exceptZero", maximumFractionDigits: 2 });
@@ -118,7 +118,7 @@ export function HotTokens() {
       <div className="intro intro-row">
         <div>
           <h1>Hot tokens</h1>
-          <p>Solana tokens from CoinGecko’s 24-hour trending pools.</p>
+          <p>Trending Solana pools over the past 24 hours. <CoinGeckoCredit /></p>
         </div>
         <button type="button" className="secondary" disabled={loading} onClick={() => void refresh()}>Refresh prices</button>
       </div>

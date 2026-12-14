@@ -10,10 +10,14 @@ export function Metrics({ rows }: { rows: readonly (readonly [string, ReactNode]
   );
 }
 
+export function CoinGeckoCredit() {
+  return <a className="coingecko-credit" href="https://www.coingecko.com/api">Powered by CoinGecko API</a>;
+}
+
 export function MarketCredit({ asOf }: { asOf?: string }) {
   return (
     <div className="market-credit">
-      <a href="https://www.coingecko.com/api">Data by Coingecko API</a>
+      <CoinGeckoCredit />
       {asOf && <time dateTime={asOf}>Updated {new Date(asOf).toLocaleTimeString(undefined, {
         hour: "numeric",
         minute: "2-digit",
