@@ -32,6 +32,7 @@ export default function DevelopersPage() {
         <p className="status">The <code>solqkit/extension</code> entry point provides the Wallet Standard connector. From the SDK folder, start the two local test apps.</p>
         <pre className="code-block"><code>npm run demo:extension</code></pre>
         <p className="status">Load the <Link href="/wallet#chrome-extension">extension demo</Link> and connect from <a href="http://localhost:4174">localhost:4174</a>. The second test app at <a href="http://localhost:4175">localhost:4175</a> requests its own permission.</p>
+        <p className="status">For a withdrawal, start the <a href={walletRepo + "#browser-extension"}>LocalNet wallet demo</a>, enable Falcon, and link the wallet to the extension.</p>
         <div className="launch-actions">
           <a className="secondary" href={extensionExample}>Extension example source</a>
         </div>
