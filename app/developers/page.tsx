@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { extensionExample, sdkDocs, walletRepo } from "../../lib/wallet-links";
+import { extensionExample, sdkDocs, sdkDownload, sdkRelease, starterDemo, walletRepo } from "../../lib/wallet-links";
 
 export const metadata: Metadata = { title: "Falcon-512 wallet SDK" };
 
@@ -13,19 +13,20 @@ export default function DevelopersPage() {
       </div>
       <section className="surface">
         <h2>TypeScript SDK</h2>
-        <p className="status">Start with wallet enrollment, Falcon-512 activation, and SPL token withdrawal examples.</p>
+        <p className="status">Install the SDK for wallet enrollment, Falcon-512 activation, and SPL token withdrawals.</p>
+        <pre className="code-block"><code>npm install {sdkDownload}</code></pre>
         <div className="launch-actions">
-          <a className="primary" href={sdkDocs}>Read the SDK docs</a>
-          <a className="secondary" href={walletRepo + "/tree/main/packages/sdk/examples/local-wallet"}>LocalNet wallet example</a>
+          <a className="primary" href={sdkDocs}>Read the install guide</a>
+          <a className="secondary" href={sdkRelease}>SDK release</a>
         </div>
-        <h3>Build the SDK from source</h3>
-        <pre className="code-block"><code>{[
-          "git clone " + walletRepo + ".git",
-          "cd solqkit/packages/sdk",
-          "npm ci",
-          "npm pack",
-        ].join("\n")}</code></pre>
-        <p className="status">Install the <code>solqkit-0.1.0.tgz</code> archive with npm in your app.</p>
+      </section>
+      <section className="surface">
+        <h2>Next.js wallet starter</h2>
+        <p className="status">Create a passkey wallet on Devnet and approve a test token withdrawal.</p>
+        <div className="launch-actions">
+          <a className="primary" href={starterDemo}>Open the Devnet starter</a>
+          <a className="secondary" href={walletRepo + "/tree/main/examples/nextjs-wallet"}>Starter source</a>
+        </div>
       </section>
       <section id="chrome-demo" className="surface result">
         <h2>Chrome extension example</h2>
